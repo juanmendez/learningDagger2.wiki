@@ -1,6 +1,6 @@
 [01.Multibinding](https://github.com/juanmendez/learningDagger2/wiki/01.Multibinding) showed how to share across different modules which were all bundled with the same component. This demo is very similar except now the binding is going across different components, in our case only two.
 
-For a subcomponent to do multibinding, it requires parent module to access what is being shared across.
+For a subcomponent to do multibinding, it requires parent module to provide what is being shared.
 
 ```Java
     /**
