@@ -1,4 +1,4 @@
-In this case we have to Components `ServerComponent` and `RequestComponent`. We want our `RequestModule` to be a submodule of `ServerModule`. Our `ServerComponent` makes it easier by providing a method declared which includes a `RequestModule`.
+In this case we have two components `ServerComponent` and `RequestComponent`. We want our `RequestModule` to be a submodule of `ServerModule`. Our `ServerComponent` makes it easier by providing a method declared which includes a `RequestModule`.
 
 ```Java
 RequestComponent newRequestModule(RequestModule requestModule);
